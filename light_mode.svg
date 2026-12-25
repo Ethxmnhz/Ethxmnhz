@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" font-family="Consolas, 'Cascadia Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="15">
+<style>
+text, tspan { white-space: pre; }
+.art { fill: #3B2F2A; }
+.head { fill: #2B211D; font-weight: 700; }
+.key { fill: #B5562F; }
+.value { fill: #4A3B33; }
+.num { fill: #5F7F4F; font-weight: 700; }
+.cc { fill: #C0A996; }
+.foot { fill: #B9A594; font-size: 12px; }
+</style>
+<rect width="1000" height="520" rx="16" fill="#FBF3E7"/>
+<text class="art" x="24" y="36" xml:space="preserve">
+<tspan x="24" y="36">             ..........  ..:::..</tspan>
+<tspan x="24" y="55">           .............   .  .....</tspan>
+<tspan x="24" y="74">         ..........::...        ....</tspan>
+<tspan x="24" y="93">       .....................       .</tspan>
+<tspan x="24" y="112">     .............   ..........       .</tspan>
+<tspan x="24" y="131">     ......................        .....</tspan>
+<tspan x="24" y="150">    ...................::::...   ........</tspan>
+<tspan x="24" y="169">   ..       ...:--=--===+++++=-:.........</tspan>
+<tspan x="24" y="188">  ....    ...:--====++++++***++=-... .  :</tspan>
+<tspan x="24" y="207">  .:    ..::--====+++++++******+=:     ..</tspan>
+<tspan x="24" y="226">    :  :-:.:::--=+********+++++++=-   ..</tspan>
+<tspan x="24" y="245">    -=.=+===-:.::-=****+-::..:---=+: :.</tspan>
+<tspan x="24" y="264">   :+*++*++--:::--=+***=--:.::-=+**-+++.</tspan>
+<tspan x="24" y="283">   :**+###*++++=--=+**+=--==+++****=+*+.</tspan>
+<tspan x="24" y="302">    +*+######**+++**#%#*++++**#####+=++</tspan>
+<tspan x="24" y="321">    .***######****###%##***#######*+**:</tspan>
+<tspan x="24" y="340">     .=+*#######*#**##**#*#######*+=+:</tspan>
+<tspan x="24" y="359">       -+**######*======+**####**+-.</tspan>
+<tspan x="24" y="378">       :=++***+===========-=***++=-</tspan>
+<tspan x="24" y="397">        -=++**++===+======++***+=-.     ..</tspan>
+<tspan x="24" y="416">        .+=++******+==++*****++=:</tspan>
+<tspan x="24" y="435">        .**++++***++++++***++=+:</tspan>
+<tspan x="24" y="454">      ..-****++======-=---==+++::---:</tspan>
+</text>
+<text x="408" y="36" xml:space="preserve">
+<tspan x="408" y="36" class="head">minhaz@ethxmnhz</tspan><tspan class="cc"> ─────────────────────────────────────────────────</tspan>
+<tspan x="408" y="55" class="cc">. </tspan><tspan class="key">OS</tspan><tspan class="cc">:................... </tspan><tspan class="value">Windows 11, Android, Linux</tspan>
+<tspan x="408" y="74" class="cc">. </tspan><tspan class="key">Uptime</tspan><tspan class="cc">:............... </tspan><tspan class="value">3 years, 5 months, 2 days</tspan>
+<tspan x="408" y="93" class="cc">. </tspan><tspan class="key">Role</tspan><tspan class="cc">:................. </tspan><tspan class="value">Penetration Tester, Founder</tspan>
+<tspan x="408" y="112" class="cc">. </tspan><tspan class="key">Building</tspan><tspan class="cc">:............. </tspan><tspan class="value">HackoSquad, AttaCai</tspan>
+<tspan x="408" y="131" class="cc">. </tspan><tspan class="key">Focus</tspan><tspan class="cc">:................ </tspan><tspan class="value">Core security, AI security, pipelines</tspan>
+<tspan x="408" y="150" class="cc">. </tspan><tspan class="key">Cloud</tspan><tspan class="cc">:................ </tspan><tspan class="value">Docker, GCP, Azure, Cloudflare, MCP</tspan>
+<tspan x="408" y="169" class="cc">. </tspan><tspan class="key">Code</tspan><tspan class="cc">:................. </tspan><tspan class="value">Python, JavaScript, PowerShell, Bash, Rust</tspan>
+<tspan x="408" y="188" class="cc">. </tspan><tspan class="key">Learning</tspan><tspan class="cc">:............. </tspan><tspan class="value">C++ (very hyped)</tspan>
+<tspan x="408" y="207" class="cc">. </tspan><tspan class="key">Writing</tspan><tspan class="cc">:.............. </tspan><tspan class="value">medium.com/@shaikhminhaz1975</tspan>
+<tspan x="408" y="226" class="cc">. </tspan><tspan class="key">Contact.LinkedIn</tspan><tspan class="cc">:..... </tspan><tspan class="value">linkedin.com/in/minhazshaikh</tspan>
+<tspan x="408" y="245" class="cc">. </tspan><tspan class="key">Contact.Email</tspan><tspan class="cc">:........ </tspan><tspan class="value">officialmnhz@gmail.com</tspan>
+<tspan x="408" y="264" class="cc">. </tspan><tspan class="key">Contact.Website</tspan><tspan class="cc">:...... </tspan><tspan class="value">hackosquad.com</tspan>
+<tspan x="408" y="283" class="cc">. </tspan><tspan class="key">Open to</tspan><tspan class="cc">:.............. </tspan><tspan class="value">CTF sponsorships, training, AI security</tspan>
+<tspan x="408" y="302" class="cc">. </tspan><tspan class="key">Location</tspan><tspan class="cc">:............. </tspan><tspan class="value">Mumbai, India</tspan>
+<tspan x="408" y="340" class="cc">. </tspan><tspan class="head">Highlights</tspan><tspan class="cc"> ────────────────────────────────────────────────</tspan>
+<tspan x="408" y="359" class="cc">. </tspan><tspan class="key">HackoSquad</tspan><tspan class="cc">:........... </tspan><tspan class="value">3,000+ users, 200+ hours, 10+ CTFs</tspan>
+<tspan x="408" y="378" class="cc">. </tspan><tspan class="key">Bug bounty</tspan><tspan class="cc">:........... </tspan><tspan class="value">20+ bugs reported</tspan>
+<tspan x="408" y="416" class="cc">. </tspan><tspan class="head">GitHub Stats</tspan><tspan class="cc"> ──────────────────────────────────────────────</tspan>
+<tspan x="408" y="435" class="cc">. </tspan><tspan class="key">Repos</tspan><tspan class="cc">:................ </tspan><tspan class="num">48   |   Stars 8</tspan>
+<tspan x="408" y="454" class="cc">. </tspan><tspan class="key">Commits</tspan><tspan class="cc">:.............. </tspan><tspan class="num">276   |   Followers 4</tspan>
+</text>
+<text x="976" y="498" text-anchor="end" class="foot">refreshed 2026-12-25 - github.com/Ethxmnhz</text>
+</svg>

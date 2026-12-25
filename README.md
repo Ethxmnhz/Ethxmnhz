@@ -1,10 +1,9 @@
-<div align="center">
-  <img src="./avatar.png" width="160" alt="Minhaz Shaikh (@ethxmnhz)" />
-  <h2>Minhaz Shaikh <sub><code>@ethxmnhz</code></sub></h2>
-  <p><b>I am a builder.</b><br/>
-  Penetration tester by day, founder by every other hour.<br/>
-  Founder of <a href="https://hackosquad.com">HackoSquad</a> and <a href="https://doom-web.founder-ae7.workers.dev/landing/">AttaCai</a> &nbsp;·&nbsp; AI security &nbsp;·&nbsp; secure development &nbsp;·&nbsp; pipelines</p>
-</div>
+<a href="https://github.com/Ethxmnhz">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ethxmnhz/Ethxmnhz/main/dark_mode.svg">
+    <img alt="Minhaz Shaikh's GitHub Profile README" src="https://raw.githubusercontent.com/Ethxmnhz/Ethxmnhz/main/light_mode.svg">
+  </picture>
+</a>
 
 <p align="center">
   <a href="https://hackosquad.com"><b>HackoSquad</b></a> &nbsp;·&nbsp;
@@ -15,8 +14,6 @@
   <a href="https://www.linkedin.com/in/minhazshaikh/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
   <a href="mailto:officialmnhz@gmail.com"><b>Email</b></a>
 </p>
-
-<p align="center"><img src="./card.svg" alt="Profile card with live GitHub stats" width="100%" /></p>
 
 ### 👋 Hey, I'm Minhaz
 
