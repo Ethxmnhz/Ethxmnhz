@@ -1,8 +1,12 @@
-"""Draws card.svg: a neofetch-style profile card with live GitHub numbers."""
-import json, os, urllib.request
+"""Draws card.svg: a profile card with the avatar and live GitHub numbers."""
+import base64
+import json
+import os
+import urllib.request
 from xml.sax.saxutils import escape
 
 USER = "Ethxmnhz"
+
 
 def api(path):
     headers = {"Accept": "application/vnd.github+json", "User-Agent": USER}
@@ -11,6 +15,7 @@ def api(path):
     req = urllib.request.Request("https://api.github.com" + path, headers=headers)
     with urllib.request.urlopen(req, timeout=30) as r:
         return json.load(r)
+
 
 user = api(f"/users/{USER}")
 repos, page = [], 1
@@ -23,26 +28,10 @@ while True:
 stars = sum(r["stargazers_count"] for r in repos if not r["fork"])
 commits = api(f"/search/commits?q=author:{USER}&per_page=1")["total_count"]
 
-art = r"""
-       (  (  (
-        )  )  )
-     .------------.
-     |            |___
-     |    >_      |   \
-     |            |   |
-     |  ethxmnhz  |___/
-     |            |
-      \          /
-   ____'--------'____
-   \________________/
-
-     I am a builder.
-""".strip("\n").split("\n")
-
 rows = [
     ("#", "minhaz@ethxmnhz"),
     ("Role", "Penetration Tester, Founder"),
-    ("Building", "HackoSquad, ATTACAI"),
+    ("Building", "HackoSquad, AttaCai"),
     ("Focus", "Core security, AI security, pipelines"),
     ("Cloud", "GCP, Azure, Cloudflare, Docker, MCP"),
     ("Languages", "Python, Rust, Bash"),
@@ -62,19 +51,49 @@ rows = [
     ("Commits", f"{commits:,}"),
 ]
 
-out = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440">',
-       '<style>text{font:15px Consolas,Menlo,monospace;fill:#F3E6D8;white-space:pre}'
-       '.k{fill:#E8956F}.h{fill:#A9BC98;font-weight:700}.d{fill:#7A675C}</style>',
-       '<rect width="900" height="440" rx="20" fill="#2B211D"/>']
-for i, line in enumerate(art):
-    out.append(f'<text x="30" y="{90 + i*20}" class="k" xml:space="preserve">{escape(line)}</text>')
+try:
+    with open("avatar.png", "rb") as f:
+        avatar = base64.b64encode(f.read()).decode("ascii")
+except Exception:
+    avatar = ""
+
+W, H = 900, 500
+out = [
+    f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}">',
+    "<style>text{font:15px Consolas,Menlo,monospace;fill:#F3E6D8;white-space:pre}"
+    ".k{fill:#E8956F}.h{fill:#A9BC98;font-weight:700}.d{fill:#7A675C}"
+    ".n{font:700 19px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#F3E6D8}"
+    ".s{font:14px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#E8956F}"
+    ".t{font:13px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#B9A594}</style>",
+    f'<rect width="{W}" height="{H}" rx="20" fill="#2B211D"/>',
+    '<defs><clipPath id="av"><circle cx="175" cy="170" r="98"/></clipPath></defs>',
+]
+if avatar:
+    out.append(
+        f'<image x="77" y="72" width="196" height="196" href="data:image/png;base64,{avatar}" '
+        'clip-path="url(#av)" preserveAspectRatio="xMidYMid slice"/>'
+    )
+else:
+    out.append(
+        '<circle cx="175" cy="170" r="98" fill="#3B2F2A"/>'
+        '<text x="175" y="184" text-anchor="middle" class="n">MS</text>'
+    )
+out += [
+    '<circle cx="175" cy="170" r="98" fill="none" stroke="#D9734E" stroke-width="3"/>',
+    '<text x="175" y="306" text-anchor="middle" class="n">Minhaz Shaikh</text>',
+    '<text x="175" y="330" text-anchor="middle" class="s">@ethxmnhz</text>',
+    '<text x="175" y="356" text-anchor="middle" class="t">I am a builder.</text>',
+]
 for i, (key, value) in enumerate(rows):
-    y = 45 + i * 21
+    y = 52 + i * 21
     if key == "#":
-        out.append(f'<text x="330" y="{y}" class="h">{escape(value)} {"─" * (58 - len(value))}</text>')
+        out.append(f'<text x="350" y="{y}" class="h">{escape(value)} {"─" * (54 - len(value))}</text>')
     elif key:
         dots = "." * (14 - len(key))
-        out.append(f'<text x="330" y="{y}" xml:space="preserve"><tspan class="k">{key}</tspan> <tspan class="d">{dots}</tspan> {escape(value)}</text>')
+        out.append(
+            f'<text x="350" y="{y}" xml:space="preserve"><tspan class="k">{key}</tspan> '
+            f'<tspan class="d">{dots}</tspan> {escape(value)}</text>'
+        )
 out.append("</svg>")
 
 with open("card.svg", "w", encoding="utf-8") as f:
