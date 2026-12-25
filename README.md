@@ -1,102 +1,105 @@
-<!-- HEADER -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&center=true&vCenter=true&color=FF0000&width=500&lines=MINHAZ+%7C+Offensive+Security+%7C+Infra+Ops" alt="Typing Header" />
-</p>
-
-<!-- ASCII BANNER -->
-<pre align="center">
-███╗   ███╗██╗███╗   ██╗██╗  ██╗ █████╗ ███████╗
-████╗ ████║██║████╗  ██║██║ ██╔╝██╔══██╗██╔════╝
-██╔████╔██║██║██╔██╗ ██║█████╔╝ ███████║███████╗
-██║╚██╔╝██║██║██║╚██╗██║██╔═██╗ ██╔══██║╚════██║
-██║ ╚═╝ ██║██║██║ ╚████║██║  ██╗██║  ██║███████║
-╚═╝     ╚═╝╚═╝╚═╝  ╚═══╝╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝
-</pre>
+<p align="center"><img src="./banner.svg" alt="Minhaz Shaikh (ethxmnhz): I am a builder." width="100%" /></p>
 
 <p align="center">
-  <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExMW1pdmlpbnRuZWYyZDBiMXVxYWdlN3k2dzhrZ2p2b2p4OG4yazBmbCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/YQitE4YNQNahy/giphy.gif" width="350" alt="Terminal Hacker GIF" />
+  <a href="https://hackosquad.com">HackoSquad</a> ·
+  <a href="https://ctf.hackosquad.com">CTF</a> ·
+  <a href="https://medium.com/@shaikhminhaz1975">Writing</a> ·
+  <a href="https://www.linkedin.com/in/minhazshaikh/">LinkedIn</a> ·
+  <a href="mailto:officialmnhz@gmail.com">Email</a>
 </p>
 
----
+<p align="center"><img src="./card.svg" alt="Profile card with live GitHub stats" width="100%" /></p>
 
-<table>
-  <tr>
-    <td>
+### 👋 Hey, pull up a chair
 
-### 🛠️ stack i touch daily
+I’m a penetration tester by day and a founder by every other hour. I work on core security, AI security, secure development and pipelines.
 
-<img src="https://img.shields.io/badge/Python-black?style=for-the-badge&logo=python" />
-<img src="https://img.shields.io/badge/Rust-orange?style=for-the-badge&logo=rust" />
-<img src="https://img.shields.io/badge/Linux-grey?style=for-the-badge&logo=linux" />
-<img src="https://img.shields.io/badge/Bash-black?style=for-the-badge&logo=gnubash" />
-<img src="https://img.shields.io/badge/Nmap-004170?style=for-the-badge&logo=nmap" />
-<img src="https://img.shields.io/badge/Burp_Suite-FB5B1D?style=for-the-badge&logo=burpsuite" />
-<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark" />
-<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase" />
-<img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql" />
+My hobby is asking “what happens if I do this?” Professionally. With permission.
 
----
+### 🏕️ HackoSquad: the thing I’m proudest of
 
-### 🔧 focus
+**Founder and creator.** A hands-on cybersecurity learning platform, because nobody learned to swim by reading a PDF about water.
 
-- 🧷 red team infra engineering  
-- 🦾 rust/bash tools  
-- ⚔️ HackoSquad challenge builder  
-- 🐧 linux internals / system debugging
+| 3,000+ users | 200+ hours | 10+ CTFs |
+|:---:|:---:|:---:|
+| reaching an international audience | of interactive, practical learning | organised, including international ones |
 
----
+- Guided modules, cloud-hosted bug bounty style labs and live CTF events
+- Proudly backed by Cloudflare and Google for Startups
 
-### 🧪 HackoSquad
+**[Come break something (legally) →](https://hackosquad.com)**
 
-> real-world tasks > points.
+### 🧰 Also on my workbench
 
-<a href="https://hackosquad.studio">
-  <img src="https://hackosquad.studio/hackosquad-banner.png" alt="HackoSquad Banner" width="100%" />
-</a>
+- **ATTACAI:** founder. <!-- TODO: one line on what it does, plus its link -->
+- **[cache-cleaner](https://github.com/Ethxmnhz/cache-cleaner):** a Windows utility, for when your PC is hoarding more than you are.
 
----
+### 🐞 In the wild
 
-### 🧠 TryHackMe
+- **20+ bugs reported** as a part-time bug bounty hunter
+- **CTF organiser:** I write the puzzles, then act innocent when you get stuck
 
-<img src="https://tryhackme-badges.s3.amazonaws.com/Minhazx.png" alt="TryHackMe Badge" />
+### 🫖 The menu (click to order)
 
----
+<details>
+<summary><b>🔐 Security, house blend</b></summary>
+<br>
 
-### 📈 GitHub stats
+Penetration testing, bug bounty, AI security and secure development.
+</details>
 
-<img src="https://github-readme-stats.vercel.app/api?username=Ethxmnhz&show_icons=true&theme=dark&hide_border=true" height="170" />
-<img src="https://github-readme-streak-stats.herokuapp.com?user=Ethxmnhz&theme=black-ice&hide_border=true" height="170" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ethxmnhz&theme=radical&layout=compact&hide_border=true" />
+<details>
+<summary><b>☁️ Cloud and pipelines, slow brewed</b></summary>
+<br>
 
----
+Docker, GCP, Azure, Cloudflare, CI/CD and MCP.
+</details>
 
-### 🌐 contact
+<details>
+<summary><b>💻 Code, freshly compiled</b></summary>
+<br>
 
-📧 [officialmnhz@gmail.com](mailto:officialmnhz@gmail.com)  
-🔗 [linkedin.com/in/minhazshaikh](https://linkedin.com/in/minhazshaikh)
+Python, Rust, Bash and currently C++.
+</details>
 
----
+<p>![Python](https://img.shields.io/badge/Python-D9734E?style=for-the-badge&logo=python&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-9A6B4F?style=for-the-badge&logo=rust&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-8A9A7B?style=for-the-badge&logo=cplusplus&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-5E4B41?style=for-the-badge&logo=gnubash&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-D9734E?style=for-the-badge&logo=docker&logoColor=white) ![Google Cloud](https://img.shields.io/badge/Google_Cloud-9A6B4F?style=for-the-badge&logo=googlecloud&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-8A9A7B?style=for-the-badge&logo=cloudflare&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-5E4B41?style=for-the-badge&logo=linux&logoColor=white)</p>
 
-### 📡 latest projects / blog
+### 🔥 Currently brewing
 
-<!-- BLOG-POST-LIST:START -->
-- 🔥 HackoSquad Lab Engine v2
-- 🛠️ Building OPSEC-Safe Redirectors
-- 🧠 Reverse Engineering WAF Bypasses
-<!-- BLOG-POST-LIST:END -->
+Learning **C++** and very hyped about it. My segmentation faults are hand-crafted in small batches.
 
----
+### 📊 The workshop, measured
 
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/74486112/253723707-6dfb2cd3-0314-45b4-bf55-7f06a0b37b52.png" width="120px" />
-  <br />
-  <b>made by MINHAZ</b>
-</p>
+<p align="center"><img src="./profile-3d-contrib/profile-season-animate.svg" alt="3D contribution graph" width="100%" /></p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=000000&height=120&section=footer" />
-</p>
+<p align="center"><img src="./metrics.svg" alt="Streaks, languages, coding habits and HackoSquad PageSpeed" width="100%" /></p>
 
-</td>
-</tr>
-</table>
+### 🧩 Bored? Solve this
+
+The secret menu is encoded below. No brute force needed, the coffee is already strong.
+
+```
+aGFja297eW91X2ZvdW5kX3RoZV9zZWNyZXRfbWVudX0=
+```
+
+<details>
+<summary>💡 Hint</summary>
+<br>
+
+It ends in an equals sign. Think of a number between 63 and 65.
+</details>
+
+<details>
+<summary>🏳️ I give up</summary>
+<br>
+
+`hacko{you_found_the_secret_menu}` (Base64). No shame. Now go try a real one at <a href="https://ctf.hackosquad.com">ctf.hackosquad.com</a>.
+</details>
+
+### ✍️ Notes from the workshop
+
+I write on **[Medium](https://medium.com/@shaikhminhaz1975)**.
+
+### 🤝 For brands and teams
+
+Want to sponsor a CTF, train your team or build something in security together? **[Say hello](mailto:officialmnhz@gmail.com)**. I reply faster than my C++ compiles.
