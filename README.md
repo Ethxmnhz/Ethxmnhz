@@ -85,13 +85,26 @@ Docker, GCP, Azure, Cloudflare, CI/CD and MCP.
 Python, JavaScript, PowerShell, Bash and Rust — and currently C++.
 </details>
 
-<p>![Python](https://img.shields.io/badge/Python-D9734E?style=for-the-badge&logo=python&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-9A6B4F?style=for-the-badge&logo=rust&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-8A9A7B?style=for-the-badge&logo=cplusplus&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-5E4B41?style=for-the-badge&logo=gnubash&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-D9734E?style=for-the-badge&logo=docker&logoColor=white) ![Google Cloud](https://img.shields.io/badge/Google_Cloud-9A6B4F?style=for-the-badge&logo=googlecloud&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-8A9A7B?style=for-the-badge&logo=cloudflare&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-5E4B41?style=for-the-badge&logo=linux&logoColor=white)</p>
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212257472-08e52665-c503-4bd9-aa20-f5a4dae769b5.gif" width="44" alt="Python" title="Python" />
+  <img src="https://user-images.githubusercontent.com/74038190/212257454-16e3712e-945a-4ca2-b238-408ad0bf87e6.gif" width="44" alt="JavaScript" title="JavaScript" />
+  <img src="https://user-images.githubusercontent.com/74038190/212257460-738ff738-247f-4445-a718-cdd0ca76e2db.gif" width="44" alt="Node.js" title="Node.js" />
+  <img src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7ed2.gif" width="44" alt="GitHub" title="GitHub" />
+  <img src="https://user-images.githubusercontent.com/74038190/212257465-7ce8d493-cac5-494e-982a-5a9deb852c4b.gif" width="44" alt="VS Code" title="VS Code" />
+  <img src="https://user-images.githubusercontent.com/74038190/212281775-b468df30-4edc-4bf8-a4ee-f52e1aaddc86.gif" width="44" alt="Git" title="Git" />
+  <img src="https://user-images.githubusercontent.com/74038190/212281763-e6ecd7ef-c4aa-45b6-a97c-f33f6bb592bd.gif" width="44" alt="Android" title="Android" />
+  <img src="https://user-images.githubusercontent.com/74038190/238200426-29fd6286-4e7b-4d6c-818f-c4765d5e39a9.gif" width="44" alt="HTML5" title="HTML5" />
+  <img src="https://user-images.githubusercontent.com/74038190/238200428-67f477ed-6624-42da-99f0-1a7b1a16eecb.gif" width="44" alt="CSS3" title="CSS3" />
+</p>
 
 ### 🌱 Currently learning
 
 **C++** — and very hyped about it. My segmentation faults are hand-crafted in small batches.
 
-<p align="center"><img src="https://user-images.githubusercontent.com/74038190/240815616-7b282ec6-fcc3-4600-90a7-2c3140549f58.gif" width="180" alt="Animated constellation" /></p>
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/240815616-7b282ec6-fcc3-4600-90a7-2c3140549f58.gif" width="150" alt="Animated constellation" />
+  <img src="https://user-images.githubusercontent.com/74038190/216649450-e63af5d5-a769-4e9f-8bd1-c2b9005dc53c.gif" width="110" alt="Typing furiously" />
+</p>
 
 ### 📊 By the numbers
 
@@ -139,6 +152,10 @@ I write on **[Medium](https://medium.com/@shaikhminhaz1975)** about cybersecurit
 ### 🤝 For brands and teams
 
 Want to sponsor a CTF, train your team, test an AI system or build something in security together? **[Say hello](mailto:officialmnhz@gmail.com)**. I reply faster than my C++ compiles.
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/minhazshaikh/"><img src="https://user-images.githubusercontent.com/74038190/235294012-0a55e343-37ad-4b0f-924f-c8431d9d2483.gif" width="44" alt="LinkedIn" /></a>
+</p>
 
 | | |
 |---|---|
