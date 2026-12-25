@@ -25,9 +25,32 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
 
+      - name: GitHub metrics
+        uses: lowlighter/metrics@latest
+        continue-on-error: true
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          filename: metrics.svg
+          base: header, activity, community, repositories
+          config_timezone: Asia/Kolkata
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: full-year
+          plugin_languages: yes
+          plugin_languages_limit: 8
+          plugin_languages_sections: most-used
+          plugin_languages_categories: markup, programming
+          plugin_habits: yes
+          plugin_habits_facts: yes
+          plugin_habits_charts: yes
+          plugin_topics: yes
+          plugin_topics_limit: 12
+          plugin_topics_mode: icons
+          plugin_pagespeed: yes
+          plugin_pagespeed_url: https://hackosquad.com
+
       - name: Commit and push
         run: |
           git config user.name github-actions
           git config user.email github-actions@github.com
-          git add dark_mode.svg light_mode.svg profile-3d-contrib
+          git add dark_mode.svg light_mode.svg profile-3d-contrib metrics.svg
           git diff --cached --quiet || (git commit -m "refresh profile art" && git push)

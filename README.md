@@ -91,7 +91,11 @@ Python, JavaScript, PowerShell, Bash and Rust — and currently C++.
 
 **C++** — and very hyped about it. My segmentation faults are hand-crafted in small batches.
 
+<p align="center"><img src="https://user-images.githubusercontent.com/74038190/240815616-7b282ec6-fcc3-4600-90a7-2c3140549f58.gif" width="180" alt="Animated constellation" /></p>
+
 ### 📊 By the numbers
+
+<p align="center"><img src="./metrics.svg" alt="GitHub metrics: activity, habits, languages, isometric calendar and more" width="100%" /></p>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Ethxmnhz&show_icons=true&hide_border=true&bg_color=FBF3E7&title_color=3B2F2A&text_color=5E4B41&icon_color=D9734E&rank_icon=github" height="165" alt="GitHub stats" />
@@ -144,6 +148,8 @@ Want to sponsor a CTF, train your team, test an AI system or build something in 
 | **Email** | [officialmnhz@gmail.com](mailto:officialmnhz@gmail.com) |
 | **HackoSquad** | [hackosquad.com](https://hackosquad.com) |
 | **AttaCai** | [try the landing page](https://doom-web.founder-ae7.workers.dev/landing/) |
+
+<p align="center"><img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="100%" alt="Pixel art desk setup" /></p>
 
 <div align="center">
   <br />
