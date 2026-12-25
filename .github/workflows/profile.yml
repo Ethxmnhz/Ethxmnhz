@@ -14,20 +14,14 @@ jobs:
     steps:
       - uses: actions/checkout@v5
 
-      - name: Info card
+      - name: Refresh profile card
         run: python3 scripts/card.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: 3D contribution graph
-        uses: yoshi389111/github-profile-3d-contrib@latest
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          USERNAME: ${{ github.repository_owner }}
 
       - name: Commit and push
         run: |
           git config user.name github-actions
           git config user.email github-actions@github.com
-          git add dark_mode.svg light_mode.svg profile-3d-contrib
-          git diff --cached --quiet || (git commit -m "refresh profile art" && git push)
+          git add dark_mode.svg light_mode.svg
+          git diff --cached --quiet || (git commit -m "refresh profile card" && git push)

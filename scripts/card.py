@@ -2,7 +2,9 @@
 
 Run from the repository root:  python3 scripts/card.py
 Data comes from the public GitHub REST API (GITHUB_TOKEN is used when present).
+The portrait (face.jpg) is embedded into the SVG as base64.
 """
+import base64
 import datetime
 import json
 import os
@@ -11,41 +13,17 @@ from xml.sax.saxutils import escape
 
 USER = "Ethxmnhz"
 
-# Pixel-art portrait converted to ASCII (40 columns x 28 rows).
-ART = r"""             ..........  ..:::..
-           .............   .  .....
-         ..........::...        ....
-       .....................       .
-     .............   ..........       .
-     ......................        .....
-    ...................::::...   ........
-   ..       ...:--=--===+++++=-:.........
-  ....    ...:--====++++++***++=-... .  :
-  .:    ..::--====+++++++******+=:     ..
-    :  :-:.:::--=+********+++++++=-   ..
-    -=.=+===-:.::-=****+-::..:---=+: :.
-   :+*++*++--:::--=+***=--:.::-=+**-+++.
-   :**+###*++++=--=+**+=--==+++****=+*+.
-    +*+######**+++**#%#*++++**#####+=++
-    .***######****###%##***#######*+**:
-     .=+*#######*#**##**#*#######*+=+:
-       -+**######*======+**####**+-.
-       :=++***+===========-=***++=-
-        -=++**++===+======++***+=-.     ..
-        .+=++******+==++*****++=:
-        .**++++***++++++***++=+:
-      ..-****++======-=---==+++::---:"""
-
-W, H = 1000, 520
-LEFT, IX, Y0, LH, COL = 24, 408, 36, 19, 24
+W, H = 1000, 500
+LEFT, IX, Y0, LH, COL = 24, 310, 36, 19, 26
+PHOTO_X, PHOTO_Y, PHOTO_W, PHOTO_H, PHOTO_R = 24, 36, 240, 231, 18
 
 THEMES = {
     "dark_mode.svg": dict(
-        bg="#1B1512", art="#EADFD3", head="#F6ECE0", key="#E8956F",
+        bg="#1B1512", head="#F6ECE0", key="#E8956F",
         val="#D9CBBE", cc="#6F5E54", num="#A9BC98", foot="#6F5E54",
     ),
     "light_mode.svg": dict(
-        bg="#FBF3E7", art="#3B2F2A", head="#2B211D", key="#B5562F",
+        bg="#FBF3E7", head="#2B211D", key="#B5562F",
         val="#4A3B33", cc="#C0A996", num="#5F7F4F", foot="#B9A594",
     ),
 }
@@ -135,6 +113,13 @@ def info_lines():
     return lines
 
 
+try:
+    with open("face.jpg", "rb") as f:
+        photo = base64.b64encode(f.read()).decode("ascii")
+except OSError:
+    photo = ""
+
+
 def build(theme):
     c = THEMES[theme]
     out = [
@@ -142,29 +127,42 @@ def build(theme):
         'font-family="Consolas, \'Cascadia Mono\', Menlo, \'DejaVu Sans Mono\', monospace" font-size="15">',
         "<style>",
         "text, tspan { white-space: pre; }",
-        f".art {{ fill: {c['art']}; }}",
         f".head {{ fill: {c['head']}; font-weight: 700; }}",
         f".key {{ fill: {c['key']}; }}",
         f".value {{ fill: {c['val']}; }}",
         f".num {{ fill: {c['num']}; font-weight: 700; }}",
         f".cc {{ fill: {c['cc']}; }}",
         f".foot {{ fill: {c['foot']}; font-size: 12px; }}",
+        ".name { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 700; font-size: 19px; }",
+        ".handle { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 14px; }",
+        ".tag { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 13px; }",
         "</style>",
         f'<rect width="{W}" height="{H}" rx="16" fill="{c["bg"]}"/>',
-        f'<text class="art" x="{LEFT}" y="{Y0}" xml:space="preserve">',
+        f'<defs><clipPath id="ph"><rect x="{PHOTO_X}" y="{PHOTO_Y}" width="{PHOTO_W}" height="{PHOTO_H}" rx="{PHOTO_R}"/></clipPath></defs>',
     ]
-    for i, line in enumerate(ART.splitlines()):
-        out.append(f'<tspan x="{LEFT}" y="{Y0 + i * LH}">{escape(line)}</tspan>')
-    out.append("</text>")
+    if photo:
+        out.append(
+            f'<image x="{PHOTO_X}" y="{PHOTO_Y}" width="{PHOTO_W}" height="{PHOTO_H}" '
+            f'href="data:image/jpeg;base64,{photo}" clip-path="url(#ph)" preserveAspectRatio="xMidYMid slice"/>'
+        )
+    out.append(
+        f'<rect x="{PHOTO_X}" y="{PHOTO_Y}" width="{PHOTO_W}" height="{PHOTO_H}" rx="{PHOTO_R}" '
+        f'fill="none" stroke="{c["key"]}" stroke-width="2.5"/>'
+    )
+    cx = PHOTO_X + PHOTO_W // 2
+    out += [
+        f'<text x="{cx}" y="{PHOTO_Y + PHOTO_H + 32}" text-anchor="middle" class="name" fill="{c["head"]}">Minhaz Shaikh</text>',
+        f'<text x="{cx}" y="{PHOTO_Y + PHOTO_H + 56}" text-anchor="middle" class="handle" fill="{c["key"]}">@ethxmnhz</text>',
+        f'<text x="{cx}" y="{PHOTO_Y + PHOTO_H + 80}" text-anchor="middle" class="tag" fill="{c["foot"]}">I am a builder.</text>',
+    ]
 
     out.append(f'<text x="{IX}" y="{Y0}" xml:space="preserve">')
     y = Y0
     for kind, key, value in info_lines():
         if kind == "head":
-            title = escape(key)
             if key == "minhaz@ethxmnhz":
                 out.append(
-                    f'<tspan x="{IX}" y="{y}" class="head">{title}</tspan>'
+                    f'<tspan x="{IX}" y="{y}" class="head">{escape(key)}</tspan>'
                     f'<tspan class="cc"> {"\u2500" * (64 - len(key))}</tspan>'
                 )
             else:
