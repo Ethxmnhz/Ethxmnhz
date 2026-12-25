@@ -14,11 +14,6 @@ jobs:
     steps:
       - uses: actions/checkout@v5
 
-      - name: Info card
-        run: python3 scripts/card.py
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
       - name: 3D contribution graph
         uses: yoshi389111/github-profile-3d-contrib@latest
         env:
@@ -32,21 +27,23 @@ jobs:
           token: ${{ secrets.METRICS_TOKEN }}
           filename: metrics.svg
           config_display: large
-          config_theme: dark
           base: header, activity, community, repositories
           config_timezone: Asia/Kolkata
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
-          plugin_languages: yes
-          plugin_languages_limit: 8
-          plugin_languages_sections: most-used
-          plugin_languages_other: yes
+          extras_css: |
+            @media (prefers-color-scheme: dark) {
+              svg { color: #D9CBBE !important; }
+              h1, h2, h3 { color: #E8956F !important; }
+              .field svg { fill: #A9BC98 !important; }
+              rect.day[fill="#ebedf0"] { fill: #2A211D !important; }
+            }
 
       - name: Commit and push
         run: |
           git config user.name github-actions
           git config user.email github-actions@github.com
-          git add dark_mode.svg light_mode.svg profile-3d-contrib
-          git diff --cached --quiet || (git commit -m "refresh profile art")
+          git add profile-3d-contrib
+          git diff --cached --quiet || (git commit -m "refresh 3D contribution graph")
           git pull --rebase origin main
           git push

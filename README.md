@@ -1,9 +1,4 @@
-<a href="https://github.com/Ethxmnhz">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ethxmnhz/Ethxmnhz/main/dark_mode.svg">
-    <img alt="Minhaz Shaikh's GitHub Profile README" src="https://raw.githubusercontent.com/Ethxmnhz/Ethxmnhz/main/light_mode.svg">
-  </picture>
-</a>
+<p align="center"><img src="./metrics.svg" alt="Minhaz Shaikh - GitHub metrics" width="100%" /></p>
 
 <p align="center">
   <a href="https://hackosquad.com"><b>HackoSquad</b></a> &nbsp;·&nbsp;
@@ -107,8 +102,6 @@ Python, JavaScript, PowerShell, Bash and Rust — and currently C++.
 </p>
 
 ### 📊 By the numbers
-
-<p align="center"><img src="./metrics.svg" alt="GitHub metrics: activity, habits, languages, isometric calendar and more" width="100%" /></p>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Ethxmnhz&show_icons=true&hide_border=true&bg_color=FBF3E7&title_color=3B2F2A&text_color=5E4B41&icon_color=D9734E&rank_icon=github" height="165" alt="GitHub stats" />
